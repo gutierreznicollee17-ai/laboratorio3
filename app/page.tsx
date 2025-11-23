@@ -5,27 +5,28 @@ import Layout from './components/Layout';
 import MusicCard from './components/MusicCard';
 import Image from 'next/image';
 
+
 const Home: React.FC = () => {
   // Datos de ejemplo para las tarjetas de música
   const featuredReleases = [
     {
       title: 'Melodías del Amanecer',
       artist: 'Aura Sonora',
-      imageUrl: '/images/album1.jpg', // Asegúrate de tener estas imágenes en tu carpeta public/images
+      imageUrl: '/images/nota2.jpg', // Asegúrate de tener estas imágenes en tu carpeta public/images
       releaseDate: '2024-06-15',
       link: '#',
     },
     {
       title: 'Ritmos Nocturnos',
       artist: 'DJ Beatmaster',
-      imageUrl: '/images/album2.jpg',
+      imageUrl: '/images/nota.jpg',
       releaseDate: '2024-07-01',
       link: '#',
     },
     {
       title: 'Armonía Eterna',
       artist: 'Luna Creciente',
-      imageUrl: '/images/album3.jpg',
+      imageUrl: '/images/nota3.jpg ',
       releaseDate: '2024-07-10',
       link: '#',
     },

@@ -2,6 +2,7 @@ import React from 'react';
 import Link from 'next/link';
 import Navbar from './Navbar';
 
+
 const Header: React.FC = () => {
   return (
     <header className="bg-secondary-dark shadow-lg">
@@ -10,6 +11,7 @@ const Header: React.FC = () => {
           🎶 APP MUSIC
         </Link>
         <Navbar />
+       
       </div>
     </header>
   );
